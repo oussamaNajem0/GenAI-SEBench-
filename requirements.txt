@@ -1,0 +1,16 @@
+colorama==0.4.6
+gitdb==4.0.12
+GitPython==3.1.59
+lizard==1.24.0
+numpy==2.5.2
+pandas==3.0.5
+pathspec==1.1.1
+PyDriller==2.10
+Pygments==2.21.0
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+six==1.17.0
+smmap==5.0.3
+tqdm==4.70.0
+types-pytz==2026.3.1.20260727
+tzdata==2026.3
